@@ -1,0 +1,146 @@
+[
+    {
+        "indicator": {
+            "id": "SL.UEM.TOTL.ZS",
+            "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+        },
+        "country": {
+            "id": "MA",
+            "value": "Morocco"
+        },
+        "countryiso3code": "MAR",
+        "date": "2025",
+        "value": 9,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 1
+    },
+    {
+        "indicator": {
+            "id": "SL.UEM.TOTL.ZS",
+            "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+        },
+        "country": {
+            "id": "MA",
+            "value": "Morocco"
+        },
+        "countryiso3code": "MAR",
+        "date": "2024",
+        "value": 9.103,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 1
+    },
+    {
+        "indicator": {
+            "id": "SL.UEM.TOTL.ZS",
+            "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+        },
+        "country": {
+            "id": "MA",
+            "value": "Morocco"
+        },
+        "countryiso3code": "MAR",
+        "date": "2023",
+        "value": 8.896,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 1
+    },
+    {
+        "indicator": {
+            "id": "SL.UEM.TOTL.ZS",
+            "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+        },
+        "country": {
+            "id": "MA",
+            "value": "Morocco"
+        },
+        "countryiso3code": "MAR",
+        "date": "2022",
+        "value": 9.413,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 1
+    },
+    {
+        "indicator": {
+            "id": "SL.UEM.TOTL.ZS",
+            "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+        },
+        "country": {
+            "id": "MA",
+            "value": "Morocco"
+        },
+        "countryiso3code": "MAR",
+        "date": "2021",
+        "value": 10.551,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 1
+    },
+    {
+        "indicator": {
+            "id": "SL.UEM.TOTL.ZS",
+            "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+        },
+        "country": {
+            "id": "MA",
+            "value": "Morocco"
+        },
+        "countryiso3code": "MAR",
+        "date": "2020",
+        "value": 11.189,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 1
+    },
+    {
+        "indicator": {
+            "id": "SL.UEM.TOTL.ZS",
+            "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+        },
+        "country": {
+            "id": "MA",
+            "value": "Morocco"
+        },
+        "countryiso3code": "MAR",
+        "date": "2019",
+        "value": 9.191,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 1
+    },
+    {
+        "indicator": {
+            "id": "SL.UEM.TOTL.ZS",
+            "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+        },
+        "country": {
+            "id": "MA",
+            "value": "Morocco"
+        },
+        "countryiso3code": "MAR",
+        "date": "2018",
+        "value": 9.272,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 1
+    },
+    {
+        "indicator": {
+            "id": "SL.UEM.TOTL.ZS",
+            "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+        },
+        "country": {
+            "id": "MA",
+            "value": "Morocco"
+        },
+        "countryiso3code": "MAR",
+        "date": "2017",
+        "value": 9.22,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 1
+    }
+]
