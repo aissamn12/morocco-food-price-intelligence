@@ -1,0 +1,7 @@
+
+project_id                = "your-gcp-project-id"
+region                    = "europe-west1"
+zone                      = "europe-west1-b"
+bucket_name               = "your-unique-morocco-food-data-lake"
+bigquery_dataset_location = "EU"
+bucket_location = "EU"
