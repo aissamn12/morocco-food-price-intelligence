@@ -1,0 +1,21 @@
+
+version: 2
+
+sources:
+  - name: silver
+    database: stunning-lambda-518815-j6
+    schema: raw_data
+    description: "Silver-layer datasets stored in BigQuery."
+
+    tables:
+      - name: silver_hcp_food_cpi
+        description: "Monthly food CPI by city and food category."
+
+      - name: silver_weather_monthly
+        description: "Monthly weather observations by city."
+
+      - name: silver_morocco_agricultural_production
+        description: "Morocco agricultural production indicators from FAOSTAT."
+
+      - name: silver_worldbank_indicators
+        description: "Morocco macroeconomic and development indicators."

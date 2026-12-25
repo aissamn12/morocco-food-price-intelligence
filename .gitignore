@@ -1,2 +1,20 @@
 # Hadoop checksum files
 *.crc
+# Python virtual environments
+.venv/
+.venv-*/
+venv/
+
+# Terraform generated files
+**/tfplan
+**/*.tfstate
+**/*.tfstate.*
+**/.terraform/
+
+# Generated logs
+logs/
+**/logs/
+
+# dbt generated files
+target/
+dbt_packages/

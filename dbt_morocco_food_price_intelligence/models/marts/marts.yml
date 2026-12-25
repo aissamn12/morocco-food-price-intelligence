@@ -1,0 +1,84 @@
+version: 2
+
+models:
+  - name: mart_food_cpi_weather
+    description: "Monthly food CPI and weather indicators by city and food category."
+    columns:
+      - name: city
+        data_tests:
+          - not_null
+
+      - name: category_code
+        data_tests:
+          - not_null
+
+      - name: month
+        data_tests:
+          - not_null
+
+      - name: cpi_index
+        data_tests:
+          - not_null
+
+    data_tests:
+      - dbt_utils.unique_combination_of_columns:
+          arguments:
+            combination_of_columns:
+              - city
+              - category_code
+              - month
+
+  - name: mart_agricultural_indicators
+    description: "Annual agricultural indicators for Morocco from FAOSTAT."
+    columns:
+      - name: area_code
+        data_tests:
+          - not_null
+
+      - name: item_code
+        data_tests:
+          - not_null
+
+      - name: element_code
+        data_tests:
+          - not_null
+
+      - name: year
+        data_tests:
+          - not_null
+
+      - name: unit
+        data_tests:
+          - not_null
+
+    data_tests:
+      - dbt_utils.unique_combination_of_columns:
+          arguments:
+            combination_of_columns:
+              - area_code
+              - item_code
+              - element_code
+              - year
+
+  - name: mart_macro_indicators
+    description: "Annual World Bank macroeconomic and development indicators."
+    columns:
+      - name: country_code
+        data_tests:
+          - not_null
+
+      - name: indicator_code
+        data_tests:
+          - not_null
+
+      - name: year
+        data_tests:
+          - not_null
+
+    data_tests:
+      - dbt_utils.unique_combination_of_columns:
+          arguments:
+            combination_of_columns:
+              - country_code
+              - indicator_code
+              - year
