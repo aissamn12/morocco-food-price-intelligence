@@ -15,9 +15,8 @@ def main():
 
     spark = get_spark_session("FAOSTAT_Silver_Transformation")
 
-    input_path = "data/processed/faostat/morocco_agricultural_production.csv"
-    output_path = "data/silver/faostat/silver_morocco_agricultural_production"
-
+    input_path = "gs://morocco-food-intelligence-2027-data-lake/bronze/faostat/processed/morocco_agricultural_production.csv"
+    output_path = "gs://morocco-food-intelligence-2027-data-lake/silver/faostat/silver_morocco_agricultural_production"
     # 1. Define the source schema explicitly
     schema = StructType([
         StructField("Area Code", IntegerType(), True),

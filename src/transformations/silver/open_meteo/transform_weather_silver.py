@@ -15,8 +15,8 @@ def main():
 
     spark = get_spark_session("OpenMeteo_Silver_Transformation")
 
-    input_path = "data/processed/open_meteo/weather_monthly.csv"
-    output_path = "data/silver/open_meteo/silver_weather_monthly"
+    input_path = "gs://morocco-food-intelligence-2027-data-lake/bronze/open_meteo/processed/weather_monthly.csv"
+    output_path = "gs://morocco-food-intelligence-2027-data-lake/silver/open_meteo/silver_weather_monthly"
 
     # 1. Define the source schema explicitly
     schema = StructType([

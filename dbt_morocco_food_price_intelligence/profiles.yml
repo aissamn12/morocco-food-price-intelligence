@@ -1,0 +1,13 @@
+morocco_food_price_intelligence:
+  target: prod
+  outputs:
+    prod:
+      type: bigquery
+      method: oauth
+      project: stunning-lambda-518815-j6
+      dataset: analytics
+      location: EU
+      threads: 4
+      job_execution_timeout_seconds: 300
+      job_retries: 1
+      priority: interactive

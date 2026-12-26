@@ -15,8 +15,8 @@ def main():
 
     spark = get_spark_session("WorldBank_Silver_Transformation")
 
-    input_path = "data/raw/worldbank"
-    output_path = "data/silver/worldbank/silver_worldbank_indicators"
+    input_path = "gs://morocco-food-intelligence-2027-data-lake/bronze/worldbank"
+    output_path = "gs://morocco-food-intelligence-2027-data-lake/silver/worldbank/silver_worldbank_indicators"
 
     # 1. Define the nested JSON schema explicitly
     schema = StructType([

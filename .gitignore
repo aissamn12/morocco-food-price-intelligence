@@ -1,5 +1,6 @@
 # Hadoop checksum files
 *.crc
+
 # Python virtual environments
 .venv/
 .venv-*/
@@ -18,3 +19,13 @@ logs/
 # dbt generated files
 target/
 dbt_packages/
+
+# Temporary Composer and deployment artifacts
+composer_versions.json
+src.zip
+
+
+# Python generated files
+__pycache__/
+*.py[cod]
+.pytest_cache/

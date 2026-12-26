@@ -14,8 +14,8 @@ def main():
 
     spark = get_spark_session("HCP_Silver_Transformation")
 
-    input_path = "data/processed/hcp/hcp_food_cpi.csv"
-    output_path = "data/silver/hcp/silver_hcp_food_cpi"
+    input_path = "gs://morocco-food-intelligence-2027-data-lake/bronze/hcp/processed/hcp_food_cpi.csv"
+    output_path = "gs://morocco-food-intelligence-2027-data-lake/silver/hcp/silver_hcp_food_cpi"
 
     # Define the source schema explicitly
     schema = StructType([
