@@ -28,4 +28,6 @@ src.zip
 # Python generated files
 __pycache__/
 *.py[cod]
-.pytest_cache/
+.pytest_cache/dbt_morocco_food_price_intelligence/.user.yml
+
+dbt_morocco_food_price_intelligence/.user.yml
